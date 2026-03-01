@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Feedback Form</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f2f6ff;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        .form-box {
+            background: white;
+            padding: 25px;
+            border-radius: 10px;
+            width: 350px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+
+        h2 {
+            text-align: center;
+        }
+
+        label {
+            display: block;
+            margin-top: 10px;
+        }
+
+        input, select, textarea {
+            width: 100%;
+            padding: 8px;
+            margin-top: 5px;
+        }
+
+        button {
+            width: 100%;
+            margin-top: 15px;
+            padding: 10px;
+            background: #4a6cff;
+            color: white;
+            border: none;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+
+        button:hover {
+            background: #334ed8;
+        }
+    </style>
+</head>
+<body>
+
+<div class="form-box">
+    <h2>Feedback Form</h2>
+
+    <form onsubmit="submitFeedback(event)">
+        <label>Name</label>
+        <input type="text" id="name" required>
+
+        <label>Email</label>
+        <input type="email" id="email" required>
+
+        <label>Subject</label>
+        <select id="subject" required>
+            <option value="">-- Select Subject --</option>
+            <option>HTML</option>
+            <option>CSS</option>
+            <option>JavaScript</option>
+            <option>Course Content</option>
+            <option>Assessments</option>
+            <option>Other</option>
+        </select>
+
+        <label>Message</label>
+        <textarea id="message" rows="4" required></textarea>
+
+        <button type="submit">Submit Feedback</button>
+    </form>
+</div>
+
+<script>
+function submitFeedback(e){
+    e.preventDefault();
+
+    let name = document.getElementById("name").value;
+    let subject = document.getElementById("subject").value;
+
+    alert("Thank you " + name + " for your feedback on " + subject + "!");
+}
+</script>
+
+</body>
+</html>

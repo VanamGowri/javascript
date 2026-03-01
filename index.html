@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MyCart - E-Commerce</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+    <h2 class="logo">MyCart</h2>
+    <ul class="menu">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#login">Login</a></li>
+        <li><a href="#fashion">Fashion</a></li>
+        <li><a href="#mobiles">Mobiles & Tablets</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</nav>
+
+<!-- HOME -->
+<section id="home" class="section">
+    <h1>Welcome to MyCart</h1>
+    <p>Shop smart. Save more.</p>
+</section>
+
+<!-- LOGIN -->
+<section id="login" class="section">
+    <h2>Login</h2>
+    <form class="login-form">
+        <input type="text" placeholder="Username" required>
+        <input type="password" placeholder="Password" required>
+        <button type="submit">Login</button>
+    </form>
+</section>
+
+<!-- FASHION -->
+<section id="fashion" class="section">
+    <h2>Fashion</h2>
+
+    <div class="product-container">
+
+        <div class="product-card">
+            <img src="dress.png" alt="Dress">
+            <h4>Women Dress</h4>
+
+            <p class="price">
+                <span class="original-price">₹1499</span>
+                <span class="final-price">₹999</span>
+                <span class="discount">30% OFF</span>
+            </p>
+
+            <select>
+                <option>Select Size</option>
+                <option>S</option>
+                <option>M</option>
+                <option>L</option>
+                <option>XL</option>
+            </select>
+
+            <button>Add to Cart</button>
+        </div>
+
+        <div class="product-card">
+            <img src="dre.jpg" alt="Dress">
+            <h4>Party Wear</h4>
+
+            <p class="price">
+                <span class="original-price">₹3299</span>
+                <span class="final-price">₹1999</span>
+                <span class="discount">40% OFF</span>
+            </p>
+
+            <select>
+                <option>Select Size</option>
+                <option>S</option>
+                <option>M</option>
+                <option>L</option>
+                <option>XL</option>
+            </select>
+
+            <button>Add to Cart</button>
+        </div>
+
+    </div>
+</section>
+
+<!-- MOBILES -->
+<section id="mobiles" class="section">
+    <h2>Mobiles & Tablets</h2>
+
+    <div class="product-container">
+
+        <div class="product-card">
+            <img src="laptop.jpg" alt="Laptop">
+            <h4>Laptop</h4>
+
+            <p class="price">
+                <span class="original-price">₹72,000</span>
+                <span class="final-price">₹65,000</span>
+                <span class="discount">10% OFF</span>
+            </p>
+
+            <button>Add to Cart</button>
+        </div>
+
+        <div class="product-card">
+            <img src="tablet.jpg" alt="Tablet">
+            <h4>Tablet</h4>
+
+            <p class="price">
+                <span class="original-price">₹42,000</span>
+                <span class="final-price">₹35,000</span>
+                <span class="discount">15% OFF</span>
+            </p>
+
+            <button>Add to Cart</button>
+        </div>
+
+    </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="section">
+    <h2>Contact Us</h2>
+    <p>Email: support@mycart.com</p>
+    <p>Phone: +91 9876543210</p>
+</section>
+
+</body>
+</html>

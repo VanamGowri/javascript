@@ -1,0 +1,11 @@
+is javascript  scripting or programming language?
+what does synchronous in nature?
+what are advantages of js?
+what is tdz?
+for in vs for-of?
+
+let marks=[2,5,6,43,67]
+for(let i=0;i<mark.length;i++){
+marks[i]=mark[i]+2
+document.write(marks[i]+"<br>")
+  clahan.skillhub.com

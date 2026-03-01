@@ -1,0 +1,10 @@
+body {
+  background-color: white;
+}
+nav {
+  background: green;
+  color: white;
+  padding: 12px;
+  display: flex;
+  justify-content:space-between;
+}

@@ -1,0 +1,626 @@
+day9-------------------------------------
+react.js
+.npx vs npm ???
+..what is virtual DOM????
+.what is DOM??
+..component based architecture??
+..what is spread opretor?
+..what is jsx?
+.difference bw destructuring vs array destructuring?
+
+Day10------------------------
+what is props???
+A..Props = Properties
+Props are used to send data from one component to another component (from parent to child).
+
+
+=====day 11======================
+State--
+.number vs parseint method?????????
+.what is configure component???
+
+========day2===========================
+conditional rendering.
+list and keys..
+css styles in react...
+
+create a app -----npx creaate-react-app project name
+
+===================day13=======================
+Home
+
+About
+
+Courses
+
+Trainers
+
+Admissions
+
+Contact
+================================day 14===============
+useeffect vs usestate
+
+===================day15===========================
+API integration..........
+
+....anchor vs link??
+An anchor (<a>) is an HTML element that creates a clickable hyperlink to navigate between pages or specific sections, whereas a link (<link>) is a non-clickable meta tag used in the <head> section to define relationships with external resources like CSS files. Anchors create interactive links, while links define document metadata. 
+
+
+...call back vs promise??????????/
+..http vs https?????
+====day16==========
+is js is compiler or transpiler?
+how js runs?
+how typescript works???
+why is typescript??
+how typescript works?
+what is typesystem??
+ typescript vs javascript comparision 
+| Feature                  | JavaScript                                    | TypeScript                                        |
+| ------------------------ | --------------------------------------------- | ------------------------------------------------- |
+| **Definition**           | Programming language used for web development | Superset of JavaScript (adds extra features)      |
+| **Typing**               | Dynamically typed                             | Statically typed                                  |
+| **Error Checking**       | Errors appear at runtime                      | Errors detected during development (compile time) |
+| **Compilation**          | Runs directly in browser                      | Must be compiled to JavaScript                    |
+| **Learning Difficulty**  | Easier for beginners                          | Slightly harder (needs type understanding)        |
+| **Code Maintainability** | Harder in large projects                      | Easier and more structured                        |
+| **Tool Support**         | Basic support                                 | Strong IDE support (auto-complete, error hints)   |
+| **OOP Features**         | Limited support                               | Strong support (interfaces, enums, generics)      |
+| **Performance**          | Same (runs as JS in browser)                  | Same (compiled into JS)                           |
+| **File Extension**       | `.js`                                         | `.ts`                                             |
+
+
+what is type inference??
+-->/Type inference refers to the automatic detection of the type of an expression in a formal language, such as programming languages and mathematical type systems. This process allows the compiler to deduce the type of a variable or function without explicit type annotations, making programming more efficient and reducing the need for repetitive type declarations.
+
+How Type Inference Works
+
+Type inference can be achieved through various methods, including:
+
+Explicit Declaration: The type is explicitly stated by the programmer. For example, in a language like C, you might write:
+
+
+folder structure of tscongig.json
+project-folder/
+│
+├── src/                → Your TypeScript source files
+│   ├── app.ts
+│   ├── index.ts
+│
+├── dist/               → Compiled JavaScript output (generated)
+│   ├── app.js
+│   ├── index.js
+│
+├── node_modules/       → Installed packages
+│
+├── tsconfig.json       → TypeScript configuration file
+├── package.json        → Project dependencies & scripts
+└── README.md
+
+what is module commonjs??
+commonjs vs es6??
+strict mode ??
+why we use outdir??
+rootdir??
+include ,exclude,files,extend,references??
+ 
+in datatype..
+string vs unknown??
+explicit vs implicit typing
+ ==========tsc filename.ts=>
+node filename.ts
+
+..Arrays.
+.Tuples
+
+======day16========
+functions
+objects
+anonymus   
+
+
+
+=================================java backend=======================
+why java..?
+what is oops??
+what are features of oops?
+inheritance,class,object,abstraction,polymorphism,encapsulation..
+what is meant by datatype?
+it defines the type of data to store the data.
+char vs string??
+
+there are four important things
+/readability
+/reusability
+/time complexity
+/space complexity
+.how to take input of primitive datatype??
+
+B question..
+import java.util.Scanner;
+public class Main{
+    public static void main (String[] args) {
+        Scanner sc=new Scanner(System.in);
+        int a=sc.nextInt();
+        int b=sc.nextInt();
+        if(a<b){
+            System.out.println("a < b");
+        }
+        else if (a>b){
+            System.out.println("a > b");
+        }
+        else{
+            System.out.println("a == b");
+        }
+    
+    }
+}
+
+c question===
+public class Main{
+    public static void main(String[] args){
+        int len=5;
+        int bred=8;
+        int area=len*bred;
+        System.out.println(area);
+    }
+}
+
+H question=================
+
+import java.util.Scanner;
+public class Main{
+    public static void main (String[] args) {
+        Scanner sc=new Scanner(System.in);
+        int w=sc.nextInt();
+        if(w%2==0){
+            System.out.println("YES");
+        }
+        else{
+            System.out.println("NO");
+        }
+        
+    }
+}
+
+
+
+G question
+import java.util.Scanner;
+public class Main{
+	public static void main(String[] args) {
+		Scanner sc=new Scanner(System.in);
+		int n=sc.nextInt();
+		int k=sc.nextInt();
+		int remaining=k%n;
+		System.out.println(remaining);
+	}
+}
+
+
+
+
+
+I question 
+
+import java.util.Scanner;
+
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        int T = sc.nextInt();   
+
+        for(int i = 0; i < T; i++) {
+            int X = sc.nextInt();  
+
+            if(X > 98) {
+                System.out.println("YES");
+            } else {
+                System.out.println("NO");
+            }
+        }
+
+    }
+}
+
+===============================day2===============================
+loops
+local vs global?
+static vs non-static??????
+===========================day3=======================
+arrys  
+=================================day4=============================
+
+public vs default?
+private vs protect?
+What is constructor? 
+why default in constructor ?
+This keyword::differentiate bw local and global variables.
+
+inheritance:it inherits it acquires the properties from one class to  another class.
+
+types:
+1.single: Single inheritance is a type of inheritance where one child class inherits from one parent class.
+2.multi-level: Multilevel inheritance is a type of inheritance where a class inherits from another class, and that class inherits from another class.
+3.heirarchy : Hierarchical inheritance is a type of inheritance where multiple child classes inherit from one parent class.
+4.hybrid: Hybrid inheritance is a combination of two or more types of inheritance.
+5.multiple: Multiple inheritance is a type of inheritance where one class inherits from more than one parent class.
+
+
+
+polymorphisms:
+ 🔹 Types of Polymorphism in Java
+
+There are 2 types:
+
+1️⃣ Compile-Time Polymorphism (Method Overloading)
+2️⃣ Run-Time Polymorphism (Method Overriding)
+
+🔹 1️⃣ Method Overloading
+✅ Definition:
+
+Method overloading means having multiple methods with the same name but different parameters in the same class.
+
+✔ It is an example of Compile-Time Polymorphism.
+
+✅ Rules:
+
+Method name must be same
+
+Parameters must be different (number/type/order)
+
+Can have different return types
+
+🔹 Example:
+class Calculator {
+
+    int add(int a, int b) {
+        return a + b;
+    }
+
+    int add(int a, int b, int c) {
+        return a + b + c;
+    }
+
+    public static void main(String[] args) {
+        Calculator obj = new Calculator();
+        System.out.println(obj.add(10, 20));
+        System.out.println(obj.add(10, 20, 30));
+    }
+}
+
+✅ Output:
+30
+60
+
+🔹 2️⃣ Method Overriding
+✅ Definition:
+
+Method overriding means a child class provides a specific implementation of a method already defined in the parent class.
+
+✔ It is an example of Run-Time Polymorphism.
+✔ Requires inheritance.
+
+✅ Rules:
+
+Method name must be same
+
+Parameters must be same
+
+Must be in parent & child class
+
+Access modifier cannot be more restrictive
+
+🔹 Example:
+class Animal {
+    void sound() {
+        System.out.println("Animal makes sound");
+    }
+}
+
+class Dog extends Animal {
+    void sound() {
+        System.out.println("Dog barks");
+    }
+
+    public static void main(String[] args) {
+        Animal obj = new Dog();
+        obj.sound();
+    }
+}
+
+.What is different order of parameters in method overloading.??
+ans: Different order of parameters means changing the sequence of data types in the method parameter list while keeping the method name same.
+
+--->can i override the main method??
+✅ Can We Override the main() Method in Java?
+🔹 Short Answer:
+
+❌ No, we cannot override the main() method in Java.
+
+🔹 Why?
+
+Because:
+
+main() method is static
+
+Method overriding requires non-static (instance) methods
+
+Static methods are class-level, not object-level
+
+Static methods are hidden, not overridden
+
+
+✅ What is a Bean Class in Java?
+🔹 Definition:
+
+A Bean class is a simple Java class that is used to store data.
+
+It contains:
+
+✔ Private variables
+✔ Public getter and setter methods
+✔ A no-argument constructor
+
+It is also called a POJO (Plain Old Java Object).
+
+.-->encapsulation: Data hiding + abstraction
+
+
+
+=======================================day5=================
+->threads
+->Exception handling 
+:use try catch block
+
+🔷 Java Exception Hierarchy Overview
+1️⃣ Throwable
+
+Root class of all errors and exceptions.
+
+Only objects of Throwable (or its subclasses) can be thrown using throw.
+
+It has two main subclasses:
+
+Error
+
+Exception
+
+🔴 1. Errors (Serious Problems)
+
+Caused by JVM or system failures.
+
+Not meant to be handled by application code.
+
+Mostly occur due to memory or system issues.
+
+Examples:
+✔ StackOverflowError
+
+Happens when method calls exceed stack limit.
+
+Common cause: infinite recursion.
+
+✔ OutOfMemoryError
+
+JVM heap memory is full.
+
+Occurs when creating too many objects.
+
+✔ VirtualMachineError
+
+JVM internal failure.
+
+Example: memory corruption.
+
+✔ LinkageError
+
+Problem in loading/linking classes.
+
+Example: incompatible class versions.
+
+👉 Important: Errors are unchecked and occur at runtime.
+
+🟢 2. Checked Exceptions (Compile-Time Exceptions)
+
+Checked by the compiler.
+
+Must be handled using try-catch or declared using throws.
+
+Usually occur due to external resources (file, database, network).
+
+✔ IOException
+
+General input/output failure.
+
+Parent of many file-related exceptions.
+
+✔ FileNotFoundException
+
+File does not exist.
+
+✔ EOFException
+
+End of file reached unexpectedly.
+
+✔ UnsupportedEncodingException
+
+Invalid character encoding used.
+
+✔ SocketException
+
+Network communication error.
+
+✔ SSLException
+
+Secure connection failure.
+
+✔ SQLException
+
+Database operation failure.
+
+👉 Important: If not handled, code will not compile.
+
+🟠 3. Unchecked Exceptions (Runtime Exceptions)
+
+Occur during program execution.
+
+Not checked at compile time.
+
+Usually caused by programming mistakes.
+
+✔ ArithmeticException
+
+Divide by zero.
+
+✔ NullPointerException
+
+Accessing object that is null.
+
+✔ IndexOutOfBoundsException
+
+Accessing invalid array or list index.
+
+✔ ClassCastException
+
+Invalid type casting.
+
+✔ IllegalArgumentException
+
+Wrong argument passed to method.
+
+✔ NumberFormatException
+
+Invalid string to number conversion.
+
+✔ SecurityException
+
+Security violation (restricted operation).
+
+👉 Important: These are subclasses of RuntimeException.
+
+->file handlng
+->matrices
+..join method in threads????????????
+..asynchronous..
+
+what is the parent most class in java?
+
+==========================Day6==========================
+
+Strings
+string vs stringbuilder vs stringbuffer in java?
+
+strings:
+immutable,no synchronization,it creates new object when modified,more memory usage
+
+| Feature                | String                           | StringBuilder                     | StringBuffer                     |
+| ---------------------- | -------------------------------- | --------------------------------- | -------------------------------- |
+| **Mutability**         | Immutable (cannot change)        | Mutable (can change)              | Mutable (can change)             |
+| **Object Creation**    | Creates new object when modified | Modifies same object              | Modifies same object             |
+| **Thread Safety**      | Yes                              | No                                | Yes                              |
+| **Performance**        | Slow when modified repeatedly    | Fastest                           | Slower than StringBuilder        |
+| **Memory Usage**       | More memory usage                | Less memory usage                 | Less memory usage                |
+| **Synchronization**    | Not required                     | Not synchronized                  | Synchronized                     |
+| **Introduced Version** | Java 1.0                         | Java 1.5                          | Java 1.0                         |
+| **Best Use Case**      | When value does not change       | Single-thread string modification | Multi-thread string modification |
+
+
+abstract vs interface??
+
+| Feature                  | Abstract Class                               | Interface                                                                               |
+| ------------------------ | -------------------------------------------- | --------------------------------------------------------------------------------------- |
+| **Definition**           | A class declared with `abstract` keyword     | A blueprint that defines methods without implementation (mostly)                        |
+| **Methods**              | Can have abstract and non-abstract methods   | Only abstract methods (before Java 8), can have default & static methods (after Java 8) |
+| **Variables**            | Can have normal variables                    | Variables are public, static, and final by default                                      |
+| **Constructors**         | Allowed                                      | Not allowed                                                                             |
+| **Multiple Inheritance** | Not supported                                | Supported (a class can implement multiple interfaces)                                   |
+| **Access Modifiers**     | Methods can be private, protected, or public | Methods are public by default                                                           |
+| **Implementation**       | Used when classes share common behavior      | Used when classes must follow common rules                                              |
+| **Keyword Used**         | `extends`                                    | `implements`                                                                            |
+| **Performance**          | Slightly faster                              | Slightly slower                                                                         |
+
+=======================================day7===========
+====================SQL====================
+=============================day1===========================
+
+Here’s a short definition for each type of DBMS:
+
+Hierarchical DBMS – Organizes data in a tree-like structure with parent-child relationships.
+
+Network DBMS – Organizes data using a graph structure, allowing many-to-many relationships.
+
+Relational DBMS (RDBMS) – Stores data in tables with rows and columns, using keys to define relationships.
+
+Object-Oriented DBMS (OODBMS) – Stores data as objects, supporting features of object-oriented programming.
+
+NoSQL DBMS – Handles large amounts of unstructured or semi-structured data without strict relational tables.
+
+INSERTION type: generic insertion like separated by ,
+
+.primary key vs unique
+.composite primary key
+.FOREIGN KEY
+
+==========================day2=====================
+.order by
+.distinct 
+.limit
+.like
+.pattern
+.dw bitwise and conditional and 
+.dw bitwise or conditional or
+.what is ldf in MySQL
+.drop vs truncate vs delete
+.functions
+.group by
+.having
+.distinct vs groupby
+.having vs where
+.sub queries
+
+select * from employee where salary > 
+db dept’s avg salary
+( select avg(salary) from employee where dept=‘db’ )
+joins
+
+===================================================================dt:27/2/26=======================================
+
+.servlets
+.MVC
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
